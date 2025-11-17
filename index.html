@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Clone Page - Exemplo Educacional</title>
+    <meta
+      name="description"
+      content="Exemplo educacional: layout inspirado em uma home moderna, sem uso de marcas ou ativos proprietários."
+    />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="styles/main.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+    <!-- Global Nav -->
+    <header class="global-nav" role="banner">
+      <div class="nav-wrap">
+        <button
+          class="nav-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+          aria-label="Abrir menu"
+        >
+          <span class="icon" aria-hidden="true">☰</span>
+        </button>
+        <a href="#" class="brand" aria-label="Página inicial">
+          <svg
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="currentColor"
+            aria-hidden="true"
+          >
+            <circle cx="12" cy="12" r="10" />
+          </svg>
+        </a>
+        <nav class="desktop-nav" aria-label="Principal">
+          <ul>
+            <li><a href="#">Loja</a></li>
+            <li><a href="#">Produtos</a></li>
+            <li><a href="#">Ofertas</a></li>
+            <li><a href="#">Novidades</a></li>
+            <li><a href="#">Suporte</a></li>
+          </ul>
+        </nav>
+        <div class="nav-actions">
+          <button class="icon-button" aria-label="Buscar">
+            <svg
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+          </button>
+          <button class="icon-button" aria-label="Sacola">
+            <svg
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M6 2h12l1 7H5l1-7Z"></path>
+              <path d="M3 9h18l-1 11H4L3 9Z"></path>
+              <path d="M9 13v4"></path>
+              <path d="M15 13v4"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Menu -->
+      <div id="mobile-menu" class="mobile-menu" hidden>
+        <div class="mobile-inner">
+          <form class="search" role="search">
+            <label class="visually-hidden" for="q">Buscar</label>
+            <input
+              id="q"
+              name="q"
+              type="search"
+              placeholder="Buscar"
+              autocomplete="off"
+            />
+          </form>
+          <ul class="mobile-links" role="menu">
+            <li role="none"><a role="menuitem" href="#">Loja</a></li>
+            <li role="none"><a role="menuitem" href="#">Produtos</a></li>
+            <li role="none"><a role="menuitem" href="#">Ofertas</a></li>
+            <li role="none"><a role="menuitem" href="#">Novidades</a></li>
+            <li role="none"><a role="menuitem" href="#">Suporte</a></li>
+          </ul>
+        </div>
+      </div>
+    </header>
+
+    <main id="conteudo" class="page-content" role="main">
+      <!-- Hero 1 (dark) -->
+      <section class="hero hero-dark">
+        <div class="hero-inner">
+          <h1 class="hero-title">Produto X</h1>
+          <p class="hero-subtitle">Poder e design em perfeita harmonia.</p>
+          <div class="hero-ctas">
+            <a class="cta primary" href="#">Saiba mais</a>
+            <a class="cta" href="#">Comprar</a>
+          </div>
+        </div>
+        <picture class="hero-media">
+          <source
+            media="(min-width:1068px)"
+            srcset="
+              https://images.unsplash.com/photo-1518779578993-ec3579fee39f?q=80&w=1600&auto=format&fit=crop
+            "
+          />
+          <source
+            media="(min-width:734px)"
+            srcset="
+              https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=1400&auto=format&fit=crop
+            "
+          />
+          <img
+            src="https://images.unsplash.com/photo-1527443154391-507e9dc6c5cc?q=80&w=1200&auto=format&fit=crop"
+            alt="Imagem ilustrativa de produto"
+          />
+        </picture>
+      </section>
+
+      <!-- Hero 2 (light) -->
+      <section class="hero hero-light">
+        <div class="hero-inner">
+          <h2 class="hero-title">Produto Y</h2>
+          <p class="hero-subtitle">Mais brilho, mais cor, mais você.</p>
+          <div class="hero-ctas">
+            <a class="cta primary" href="#">Saiba mais</a>
+            <a class="cta" href="#">Comprar</a>
+          </div>
+        </div>
+        <picture class="hero-media">
+          <source
+            media="(min-width:1068px)"
+            srcset="
+              https://images.unsplash.com/photo-1520256862855-398228c41684?q=80&w=1600&auto=format&fit=crop
+            "
+          />
+          <source
+            media="(min-width:734px)"
+            srcset="
+              https://images.unsplash.com/photo-1512496015851-a90fb38ba796?q=80&w=1400&auto=format&fit=crop
+            "
+          />
+          <img
+            src="https://images.unsplash.com/photo-1516726817505-f5ed825624d8?q=80&w=1200&auto=format&fit=crop"
+            alt="Imagem ilustrativa de tela colorida"
+          />
+        </picture>
+      </section>
+
+      <!-- Promo grid -->
+      <section class="promos" aria-label="Destaques">
+        <div class="promo-grid">
+          <article class="tile dark">
+            <h3>Fones Z</h3>
+            <p>Som imersivo e bateria incrível.</p>
+            <div class="links">
+              <a href="#">Saiba mais</a><a href="#">Comprar</a>
+            </div>
+          </article>
+          <article class="tile light">
+            <h3>Relógio W</h3>
+            <p>Saúde e estilo no seu pulso.</p>
+            <div class="links">
+              <a href="#">Saiba mais</a><a href="#">Comprar</a>
+            </div>
+          </article>
+          <article class="tile light">
+            <h3>TV+ Casa</h3>
+            <p>Entretenimento e automação residencial.</p>
+            <div class="links">
+              <a href="#">Saiba mais</a><a href="#">Assinar</a>
+            </div>
+          </article>
+          <article class="tile dark">
+            <h3>Notebook Pro</h3>
+            <p>Desempenho para criadores.</p>
+            <div class="links">
+              <a href="#">Saiba mais</a><a href="#">Comprar</a>
+            </div>
+          </article>
+          <article class="tile light">
+            <h3>Tablet Air</h3>
+            <p>Leve, rápido, versátil.</p>
+            <div class="links">
+              <a href="#">Saiba mais</a><a href="#">Comprar</a>
+            </div>
+          </article>
+          <article class="tile dark">
+            <h3>Smartphone S</h3>
+            <p>Câmeras avançadas e mais bateria.</p>
+            <div class="links">
+              <a href="#">Saiba mais</a><a href="#">Comprar</a>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer" role="contentinfo">
+      <div class="foot-notes">
+        <p>Este é um exemplo educacional. Não é afiliado a nenhuma marca.</p>
+      </div>
+      <div class="footer-columns" aria-label="Links de rodapé">
+        <section>
+          <h3>Descobrir</h3>
+          <ul>
+            <li><a href="#">Novidades</a></li>
+            <li><a href="#">Para empresas</a></li>
+            <li><a href="#">Para educação</a></li>
+            <li><a href="#">Acessibilidade</a></li>
+          </ul>
+        </section>
+        <section>
+          <h3>Loja</h3>
+          <ul>
+            <li><a href="#">Encontrar loja</a></li>
+            <li><a href="#">Status do pedido</a></li>
+            <li><a href="#">Formas de pagamento</a></li>
+          </ul>
+        </section>
+        <section>
+          <h3>Suporte</h3>
+          <ul>
+            <li><a href="#">Central de ajuda</a></li>
+            <li><a href="#">Garantia</a></li>
+            <li><a href="#">Contato</a></li>
+          </ul>
+        </section>
+        <section>
+          <h3>Empresa</h3>
+          <ul>
+            <li><a href="#">Sobre</a></li>
+            <li><a href="#">Carreiras</a></li>
+            <li><a href="#">Imprensa</a></li>
+          </ul>
+        </section>
+      </div>
+      <div class="legal-bar">
+        <p>Brasil (Português)</p>
+        <ul>
+          <li><a href="#">Política de privacidade</a></li>
+          <li><a href="#">Termos de uso</a></li>
+          <li><a href="#">Mapa do site</a></li>
+        </ul>
+      </div>
+    </footer>
+
+    <script src="scripts/main.js" defer></script>
+  </body>
+</html>
